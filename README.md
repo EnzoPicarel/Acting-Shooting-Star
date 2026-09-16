@@ -7,8 +7,11 @@
     <a href="#-getting-started"><strong>Get Started »</strong></a>
   </p>
   
-  ![CI Status](https://img.shields.io/badge/build-passing-brightgreen)
-  ![License](https://img.shields.io/badge/license-MIT-blue)
+  <p align="center">
+    <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white">
+    <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat&amp;logo=nodedotjs&amp;logoColor=white">
+    <img alt="Actor Model" src="https://img.shields.io/badge/Actor%20Model-7C3AED?style=flat&amp;logoColor=white">
+  </p>
 </div>
 
 ## 🔍 About The Project
